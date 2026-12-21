@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+﻿import { Component } from '@angular/core';
 
 interface Habilidade {
-  imagem: string;
+  sigla: string;
   titulo: string;
   descricao: string;
 }
@@ -14,30 +14,29 @@ interface Habilidade {
 export class Habilidades {
   public readonly habilidades: Habilidade[] = [
     {
+      sigla: 'GH',
       titulo: 'Git/Github',
       descricao: 'Controle de versão e colaboração em projetos de software.',
-      imagem: 'https://skillicons.dev/icons?i=github',
     },
     {
+      sigla: 'VS',
       titulo: 'VsCode',
       descricao: 'Editor de texto para desenvolvimento de aplicações.',
-      imagem: 'https://skillicons.dev/icons?i=vscode',
     },
     {
+      sigla: 'DK',
       titulo: 'Docker',
-      descricao:
-        'Plataforma para desenvolvimento, entrega e operação de aplicações em contêineres.',
-      imagem: 'https://skillicons.dev/icons?i=docker',
+      descricao: 'Plataforma para desenvolvimento, entrega e operação de aplicações em contêineres.',
     },
     {
+      sigla: 'AZ',
       titulo: 'Azure',
       descricao: 'Plataforma de computação em nuvem da Microsoft.',
-      imagem: 'https://skillicons.dev/icons?i=azure',
     },
     {
+      sigla: '.NET',
       titulo: '.NET',
       descricao: 'Plataforma de desenvolvimento de software da Microsoft.',
-      imagem: 'https://skillicons.dev/icons?i=dotnet',
     },
   ];
 }

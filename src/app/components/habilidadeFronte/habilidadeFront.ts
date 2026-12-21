@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+﻿import { Component } from '@angular/core';
 
 interface HabilidadeFronte {
-  imagem: string;
+  sigla: string;
   titulo: string;
   descricao: string;
 }
@@ -14,34 +14,34 @@ interface HabilidadeFronte {
 export class HabilidadesFronte {
   public readonly habilidades: HabilidadeFronte[] = [
     {
+      sigla: 'HTML',
       titulo: 'HTML',
       descricao: 'Linguagem de marcação para criação de páginas web.',
-      imagem: 'https://skillicons.dev/icons?i=html',
     },
     {
+      sigla: 'SCSS',
       titulo: 'SCSS',
       descricao: 'Linguagem de folha de estilo para criação de páginas web.',
-      imagem: 'https://skillicons.dev/icons?i=scss',
     },
     {
+      sigla: 'TS',
       titulo: 'TypeScript',
       descricao: 'Linguagem de programação para desenvolvimento de aplicações web.',
-      imagem: 'https://skillicons.dev/icons?i=typescript',
     },
     {
+      sigla: 'NG',
       titulo: 'Angular',
       descricao: 'Framework para desenvolvimento de aplicações web.',
-      imagem: 'https://skillicons.dev/icons?i=angular',
     },
     {
+      sigla: 'RX',
       titulo: 'RxJS',
       descricao: 'Biblioteca para programação reativa.',
-      imagem: 'https://skillicons.dev/icons?i=rxjs',
     },
     {
+      sigla: 'CY',
       titulo: 'Cypress',
       descricao: 'Framework para testes de ponta a ponta.',
-      imagem: 'https://skillicons.dev/icons?i=cypress',
     },
   ];
 }

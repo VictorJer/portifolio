@@ -1,15 +1,22 @@
-<!-- <div class="bg-gradient-top-to-bottom-smooth"> -->
-<app-navbar></app-navbar>
+﻿<app-navbar></app-navbar>
 
-<app-sobre></app-sobre>
+<main id="conteudo-principal">
+  <app-sobre></app-sobre>
 
-<!-- <div class="bg-gradient-top-to-bottom-smooth"></div> -->
+  <section id="habilidades" class="skills-section" aria-labelledby="skills-title">
+    <div class="skills-inner">
+      <div class="section-heading">
+        <p class="section-kicker">STACK / FERRAMENTAS</p>
+        <h2 id="skills-title">Habilidades</h2>
+        <p>Uma seleção das tecnologias que uso para construir e entregar aplicações.</p>
+      </div>
 
-<!-- <div class="mascara-gradiente"></div> -->
+      <div class="skills-groups">
+        <app-habilidades></app-habilidades>
+        <app-habilidadesFront></app-habilidadesFront>
+      </div>
+    </div>
+  </section>
 
-<app-habilidades></app-habilidades>
-
-<app-habilidadesFront></app-habilidadesFront>
-
-<app-projetos></app-projetos>
-<!-- </div> -->
+  <app-projetos></app-projetos>
+</main>
