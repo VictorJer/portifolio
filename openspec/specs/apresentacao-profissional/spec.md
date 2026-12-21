@@ -7,11 +7,11 @@ Permite que visitantes identifiquem rapidamente Victor Jeremias, compreendam sua
 ## Requirements
 
 ### Requirement: Apresentação imediata
-A primeira seção SHALL exibir o nome de Victor Jeremias, sua atuação como desenvolvedor full stack e uma apresentação breve sem exigir interação prévia.
+A primeira seção SHALL exibir o nome de Victor Jeremias, sua atuação principal como desenvolvedor backend, sua experiência full stack como informação complementar e uma apresentação breve sem exigir interação prévia.
 
 #### Scenario: Primeiro acesso
 - **WHEN** a pessoa abre o portfólio
-- **THEN** encontra o nome, a atuação profissional e a apresentação breve na primeira seção
+- **THEN** encontra o nome, a atuação backend em destaque, a informação full stack em segundo plano e a apresentação breve na primeira seção
 
 ### Requirement: Retrato identificado
 A primeira seção SHALL exibir uma foto de Victor com uma descrição textual que o identifique.
