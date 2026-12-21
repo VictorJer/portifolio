@@ -44,4 +44,32 @@ export class HabilidadesFronte {
       descricao: 'Framework para testes de ponta a ponta.',
     },
   ];
+
+  public readonly ferramentas: HabilidadeFronte[] = [
+    {
+      sigla: 'VS',
+      titulo: 'VS Code',
+      descricao: 'Editor de código usado no desenvolvimento das aplicações.',
+    },
+    {
+      sigla: 'GH',
+      titulo: 'Git/GitHub',
+      descricao: 'Controle de versão e colaboração em projetos de software.',
+    },
+    {
+      sigla: 'DK',
+      titulo: 'Docker',
+      descricao: 'Plataforma para desenvolvimento, entrega e operação de aplicações em contêineres.',
+    },
+    {
+      sigla: 'AZ',
+      titulo: 'Azure',
+      descricao: 'Plataforma de computação em nuvem da Microsoft.',
+    },
+    {
+      sigla: '.NET',
+      titulo: '.NET',
+      descricao: 'Plataforma de desenvolvimento usada pelos projetos backend apresentados.',
+    },
+  ];
 }

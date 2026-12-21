@@ -14,29 +14,34 @@ interface Habilidade {
 export class Habilidades {
   public readonly habilidades: Habilidade[] = [
     {
-      sigla: 'GH',
-      titulo: 'Git/Github',
-      descricao: 'Controle de versão e colaboração em projetos de software.',
+      sigla: 'C#',
+      titulo: 'C#',
+      descricao: 'Linguagem usada para implementar regras de negócio e serviços nos projetos .NET.',
     },
     {
-      sigla: 'VS',
-      titulo: 'VsCode',
-      descricao: 'Editor de texto para desenvolvimento de aplicações.',
+      sigla: 'API',
+      titulo: 'ASP.NET Core',
+      descricao: 'Base das APIs e aplicações web que atendem os projetos apresentados.',
     },
     {
-      sigla: 'DK',
-      titulo: 'Docker',
-      descricao: 'Plataforma para desenvolvimento, entrega e operação de aplicações em contêineres.',
+      sigla: 'EF',
+      titulo: 'Entity Framework',
+      descricao: 'Mapeamento objeto-relacional usado para trabalhar com os dados da aplicação.',
     },
     {
-      sigla: 'AZ',
-      titulo: 'Azure',
-      descricao: 'Plataforma de computação em nuvem da Microsoft.',
+      sigla: 'SQL',
+      titulo: 'SQL Server',
+      descricao: 'Banco relacional usado para armazenar os dados dos projetos .NET.',
     },
     {
-      sigla: '.NET',
-      titulo: '.NET',
-      descricao: 'Plataforma de desenvolvimento de software da Microsoft.',
+      sigla: 'RMQ',
+      titulo: 'RabbitMQ',
+      descricao: 'Broker de mensagens usado no fluxo de geração de certificados.',
+    },
+    {
+      sigla: 'MT',
+      titulo: 'MassTransit',
+      descricao: 'Abstração de mensageria usada com RabbitMQ no projeto de certificados.',
     },
   ];
 }

@@ -14,3 +14,20 @@
     }
   </ul>
 </div>
+
+<div class="skill-group">
+  <h3>Ferramentas de apoio</h3>
+  <ul class="skill-list">
+    @for (ferramenta of ferramentas; track ferramenta.titulo) {
+      <li>
+        <article class="skill-card">
+          <span class="skill-mark" aria-hidden="true">{{ ferramenta.sigla }}</span>
+          <div>
+            <h4>{{ ferramenta.titulo }}</h4>
+            <p>{{ ferramenta.descricao }}</p>
+          </div>
+        </article>
+      </li>
+    }
+  </ul>
+</div>

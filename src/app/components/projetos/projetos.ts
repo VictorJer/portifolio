@@ -20,7 +20,7 @@ export class Projetos {
     {
       titulo: 'Gerador de Certificados Online',
       descricao:
-        'A aplicação permite cadastrar cursos e gerar certificados online para os participantes.',
+        'API REST em .NET para autenticar usuários, cadastrar cursos e solicitar certificados em lote. A geração dos PDFs é processada de forma assíncrona com MassTransit e RabbitMQ, com download em ZIP e persistência em SQL Server via Entity Framework.',
       urlImagem: 'img/gerador-certificados.svg',
       textoAlternativo:
         'Ilustração de um certificado digital com selo, assinatura e área de identificação do participante.',
@@ -38,7 +38,7 @@ export class Projetos {
     {
       titulo: 'Gadeias cursos',
       descricao:
-        'A aplicação permite cadastrar cursos, alunos, tutores, turmas e categorias de cursos.',
+        'Aplicação ASP.NET Core MVC para organizar cursos, alunos, tutores, turmas, categorias e matrículas, com autenticação ASP.NET Core Identity e persistência em SQL Server via Entity Framework.',
       urlImagem: 'img/curso.png',
       textoAlternativo:
         'Captura do painel de gestão do Gadeias Cursos, com cartões para alunos, tutores, cursos, turmas e categorias.',
