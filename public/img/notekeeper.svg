@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Ilustração conceitual do NoteKeeper</title>
+  <desc id="description">Um caderno aberto com anotações categorizadas protegido por um escudo de autenticação.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1d1826" />
+      <stop offset="1" stop-color="#0d0a12" />
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffaf8" />
+      <stop offset="1" stop-color="#d9c8d7" />
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#68405f" />
+      <stop offset="1" stop-color="#32223d" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#9a668b" stop-opacity=".32" />
+      <stop offset="1" stop-color="#9a668b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)" />
+  <circle cx="630" cy="334" r="315" fill="url(#glow)" />
+  <path d="M95 558H1105M95 117H1105" stroke="#cdb9d1" stroke-opacity=".12" />
+  <path d="M328 178L535 206V502L328 469Z" fill="url(#cover)" stroke="#ce8b9f" stroke-opacity=".75" stroke-width="3" />
+  <path d="M535 206C611 185 688 184 765 205V500C686 478 611 479 535 502Z" fill="url(#paper)" stroke="#fffaf8" stroke-opacity=".75" stroke-width="3" />
+  <path d="M542 232C610 214 686 215 756 235M542 272C610 254 686 255 756 275M542 312C610 294 686 295 756 315M542 352C610 334 686 335 756 355" fill="none" stroke="#8d718d" stroke-opacity=".55" stroke-width="4" stroke-linecap="round" />
+  <path d="M566 412L584 430L620 390" fill="none" stroke="#7c526d" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" />
+  <path d="M637 417H747" stroke="#7c526d" stroke-linecap="round" stroke-opacity=".55" stroke-width="5" />
+  <path d="M534 206V502" stroke="#ce8b9f" stroke-opacity=".55" stroke-width="4" />
+  <circle cx="533" cy="245" r="5" fill="#38243e" />
+  <circle cx="533" cy="294" r="5" fill="#38243e" />
+  <circle cx="533" cy="343" r="5" fill="#38243e" />
+  <circle cx="533" cy="392" r="5" fill="#38243e" />
+  <circle cx="533" cy="441" r="5" fill="#38243e" />
+
+  <g transform="translate(785 175)">
+    <path d="M84 8L151 32V94C151 143 123 181 84 201C45 181 17 143 17 94V32Z" fill="#3f2948" stroke="#f2c1cb" stroke-width="3" />
+    <rect x="54" y="87" width="60" height="47" rx="8" fill="#ce8b9f" />
+    <path d="M66 87V70C66 46 102 46 102 70V87" fill="none" stroke="#fffaf8" stroke-linecap="round" stroke-width="8" />
+    <circle cx="84" cy="108" r="6" fill="#211521" />
+    <path d="M84 114V122" stroke="#211521" stroke-linecap="round" stroke-width="4" />
+  </g>
+
+  <g transform="translate(815 411)">
+    <rect width="152" height="42" rx="21" fill="#39243f" stroke="#cdb9d1" stroke-opacity=".5" />
+    <circle cx="22" cy="21" r="6" fill="#ce8b9f" />
+    <text x="42" y="27" fill="#fffaf8" font-family="Consolas, monospace" font-size="14" letter-spacing="2">CATEGORIAS</text>
+    <rect x="28" y="55" width="124" height="42" rx="21" fill="#39243f" stroke="#cdb9d1" stroke-opacity=".5" />
+    <circle cx="50" cy="76" r="6" fill="#cdb9d1" />
+    <text x="70" y="82" fill="#fffaf8" font-family="Consolas, monospace" font-size="14" letter-spacing="2">NOTAS</text>
+  </g>
+
+  <text x="112" y="91" fill="#f2c1cb" font-family="Consolas, monospace" font-size="17" font-weight="700" letter-spacing="5">AUTENTICAÇÃO / ORGANIZAÇÃO / PRIVACIDADE</text>
+  <text x="1088" y="604" fill="#cdb9d1" fill-opacity=".6" font-family="Consolas, monospace" font-size="14" letter-spacing="3" text-anchor="end">NOTEKEEPER · API</text>
+</svg>

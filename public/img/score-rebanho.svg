@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Ilustração conceitual do Score do Rebanho</title>
+  <desc id="description">Um bovino ao lado de um medidor de avaliação e um registro persistido.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#202017" />
+      <stop offset="1" stop-color="#0d0b0c" />
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#46513e" />
+      <stop offset="1" stop-color="#273329" />
+    </linearGradient>
+    <linearGradient id="score" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#ce8b9f" />
+      <stop offset="1" stop-color="#f2c1cb" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#82906b" stop-opacity=".24" />
+      <stop offset="1" stop-color="#82906b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)" />
+  <circle cx="585" cy="338" r="318" fill="url(#glow)" />
+  <path d="M95 558H1105M95 117H1105" stroke="#cdb9d1" stroke-opacity=".12" />
+  <path d="M96 488C240 450 315 476 430 458C561 438 646 470 763 449C893 426 994 455 1104 424V558H96Z" fill="url(#field)" />
+  <path d="M96 488C240 450 315 476 430 458C561 438 646 470 763 449C893 426 994 455 1104 424" fill="none" stroke="#a5b18b" stroke-opacity=".6" stroke-width="3" />
+  <path d="M165 473L177 438M224 468L237 431M1002 442L1015 407M1061 434L1075 397" stroke="#a5b18b" stroke-opacity=".5" stroke-width="3" />
+
+  <g transform="translate(210 258)">
+    <path d="M73 87C74 56 102 37 138 37H224C247 37 265 52 275 71L311 87L319 116L299 133H271L257 197H235L229 139H131L119 197H97L96 139H69L49 177H28L42 112Z" fill="#e2d9ce" stroke="#fffaf8" stroke-opacity=".78" stroke-width="3" />
+    <path d="M255 71L287 80L306 96L278 101Z" fill="#171117" />
+    <path d="M269 59L282 45L294 61M242 56L247 40L260 55" fill="none" stroke="#e2d9ce" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" />
+    <circle cx="287" cy="88" r="4" fill="#171117" />
+    <path d="M74 86C45 75 33 58 37 38M35 39L22 29" fill="none" stroke="#e2d9ce" stroke-linecap="round" stroke-width="6" />
+    <path d="M116 48C132 63 132 82 116 98M164 40C150 59 156 78 177 86M207 44C194 63 202 82 222 92" fill="none" stroke="#6b304e" stroke-linecap="round" stroke-width="13" />
+    <path d="M114 135V185M235 135V185" stroke="#e2d9ce" stroke-linecap="round" stroke-width="14" />
+    <path d="M105 197H126M224 197H246" stroke="#fffaf8" stroke-linecap="round" stroke-width="7" />
+  </g>
+
+  <g transform="translate(665 201)">
+    <path d="M28 183A154 154 0 0 1 336 183" fill="none" stroke="#cdb9d1" stroke-opacity=".24" stroke-linecap="round" stroke-width="20" />
+    <path d="M28 183A154 154 0 0 1 293 74" fill="none" stroke="url(#score)" stroke-linecap="round" stroke-width="20" />
+    <path d="M182 181L279 102" stroke="#fffaf8" stroke-linecap="round" stroke-width="7" />
+    <circle cx="182" cy="181" r="16" fill="#f2c1cb" stroke="#171117" stroke-width="5" />
+    <text x="182" y="144" fill="#fffaf8" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="800" text-anchor="middle">82</text>
+    <text x="182" y="227" fill="#f2c1cb" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="4" text-anchor="middle">SCORE</text>
+    <path d="M63 257H301" stroke="#cdb9d1" stroke-opacity=".36" stroke-width="2" />
+    <text x="182" y="290" fill="#cdb9d1" font-family="Consolas, monospace" font-size="14" letter-spacing="3" text-anchor="middle">CÁLCULO · RESULTADO · HISTÓRICO</text>
+  </g>
+
+  <g transform="translate(970 365)">
+    <ellipse cx="46" cy="12" rx="46" ry="13" fill="#403244" stroke="#ce8b9f" stroke-width="2" />
+    <path d="M0 12V76C0 84 21 91 46 91S92 84 92 76V12" fill="#38243e" stroke="#ce8b9f" stroke-width="2" />
+    <path d="M0 43C0 51 21 58 46 58S92 51 92 43M0 68C0 76 21 83 46 83S92 76 92 68" fill="none" stroke="#ce8b9f" stroke-opacity=".75" stroke-width="2" />
+  </g>
+
+  <text x="112" y="91" fill="#f2c1cb" font-family="Consolas, monospace" font-size="17" font-weight="700" letter-spacing="5">PECUÁRIA / ANÁLISE / RESULTADOS PERSISTIDOS</text>
+  <text x="1088" y="604" fill="#cdb9d1" fill-opacity=".6" font-family="Consolas, monospace" font-size="14" letter-spacing="3" text-anchor="end">SCORE DO REBANHO · MVC</text>
+</svg>
